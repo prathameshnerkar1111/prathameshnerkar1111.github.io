@@ -13,7 +13,7 @@
   'use strict';
 
   // STEP 1: Paste your deployed Google Apps Script Web App URL below
-  const TRACKER_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+  const TRACKER_URL = 'https://script.google.com/macros/s/AKfycbxGcAHcdFzEqYt7WMpAVRQpUcTyzsVISPN0m82EUwU98yB6A6UgPONIzVqOXtL5aXV0-Q/exec';
 
   const params = new URLSearchParams(window.location.search);
   const isDashboardView = params.get('dashboard') === '1';
